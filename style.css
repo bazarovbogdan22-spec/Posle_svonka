@@ -190,3 +190,4 @@ h1, h2, h3, .logo { font-family: "PT Serif", Georgia, serif; }
 #lang[aria-checked="true"] i { background: var(--bud); }
 #lang[aria-checked="true"] i::after { transform: translateX(22px); }
 .motto { max-width: 34ch; margin: 40px auto 0; text-align: center; font-family: Caveat, cursive; font-size: 1.7rem; line-height: 1.3; color: var(--red); }
+.logo { display: inline-flex; align-items: center; gap: 10px; }
